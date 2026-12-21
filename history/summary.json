@@ -4,17 +4,17 @@
     "url": "https://www.cptec.inpe.br/dsat",
     "icon": "https://icons.duckduckgo.com/ip3/www.cptec.inpe.br.ico",
     "slug": "dsat",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.34%",
-    "time": 3558,
+    "time": 3559,
     "timeDay": 1597,
-    "timeWeek": 2521,
-    "timeMonth": 2737,
-    "timeYear": 3148,
+    "timeWeek": 2507,
+    "timeMonth": 2743,
+    "timeYear": 3150,
     "dailyMinutesDown": {
       "2026-01-09": 17,
       "2026-01-10": 21,
@@ -34,7 +34,8 @@
       "2026-07-01": 90,
       "2026-08-11": 56,
       "2026-09-17": 413,
-      "2026-09-18": 181
+      "2026-09-18": 181,
+      "2026-12-21": 0
     }
   }
 ]
